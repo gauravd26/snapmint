@@ -1,0 +1,13 @@
+//tagname[@attribute='value'] 
+//input[@id='username'] #username By attribute
+//div[@class='header'] By class
+//button[text()='Login'] By text //span[contains(text(),'Mobile')]
+//tagname[contains(@attribute,'value')] by Contains
+-  //button[contains(text(),'Log')]
+-  //div[contains(@class,'head')]
+Sibling
+//tagname/following-sibling::tagname
+ (//tagname[@attr='value'])[1]
+
+//*[@id="select_plan"]
+/html/body/div[1]/main/div/div/div[2]/div[2]/div[6]/div[2]/div[2]/div[1]/div[1]/input
